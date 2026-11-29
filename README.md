@@ -24,9 +24,7 @@ There's something really interesting about knowing that the Internet was born ar
 
 ## Linux!
 
-I'm a NixOS user. I love configuring *everything*, and doing it declaratively scratches an itch.
-
-Being a Nix user on top of using Linux does cause headaches, but it's well worth it.
+Being a NixOS user on top of using Linux as a daily driver does cause headaches, but it's well worth it.
 
 ## Other stuff!
 
