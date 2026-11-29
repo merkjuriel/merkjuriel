@@ -1,34 +1,12 @@
-## Mercurial (adj.)
-
-/mɝˈkjʊɹiəl/
-
-Changing often (Merriam-Webster, n.d.). Describes my hobbies and projects.
-
-## Programming!!!
+> **Mercurial** (adj.) <br />/mɝˈkjʊɹiəl/
+> 
+> Changing often.
 
 Coding is fun! It's one of the few hobbies of mine that never gets old.
 
 I mainly program in **Python**. I'm fairly fluent in **Java**, **JavaScript** and **Visual Basic**, and I'm currently exploring **C++** and **GDScript** (for game development).
 
 I also enjoy web development, especially with **HTML** and **CSS**. I try to hand-code my projects with as few libraries as possible, as a challenge. I'm also really into learning about accessibility for the web, and I try to make my websites as accessible as possible by default.
-
-## Networking!
-
-Networking is fun if you gaslight yourself into thinking it's fun.
-
-Networking is fun.
-
-I run a bunch of servers on my Raspberry Pi and I learn a bunch of things along the way.
-
-There's something really interesting about knowing that the Internet was born around the 80s, and people built technologies on top of existing technologies, creating a mess of future-proof and non-future-proof and backwards-compatible and non-backwards-compatible stuff that somehow work together that still somehow work today. It's actually cool when you think about it. Convoluted, complicated, and often times confusing, but cool nonetheless.
-
-## Linux!
-
-Being a NixOS user on top of using Linux as a daily driver does cause headaches, but it's well worth it.
-
-## Other stuff!
-
-I enjoy linguistics and I love learning about random things. Yap to me, please.
 
 ---
 
